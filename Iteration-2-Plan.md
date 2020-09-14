@@ -2,11 +2,11 @@
 **Goal**: Improve the navigation and page layout, and add an ending date for voting on a poll. 
 Externalize configuration data for security and portability.
 ## Features
-1. has an ending date for voting
+1. Has an ending date for voting
 2. Add two methods in Question class:
    - `is_published` returns true if the current date is on or after the question’s publication date.
    - `can_vote` returns true if voting is currently allowed for this question
-3. create unit tests for `is_published` and `can_vote`.
+3. Create unit tests for `is_published` and `can_vote`.
 4. If someone navigates to the polls detail page for a poll where voting is not allowed, redirect them to the polls index page and show an error message.
 5. Improve navigation.
    - On the polls index page, add “vote” and “results” links for each question.
