@@ -1,4 +1,4 @@
-## Iteration 2 Plan
+## Iteration 3 Plan
 **Goal**: Has the user authentication system and each user is limited to one vote for each poll
 
 ## Features
