@@ -1,5 +1,5 @@
 ## Iteration 3 Plan
-**Goal**: Has the user authentication system and each user is limited to one vote for each poll
+**Goal**: Has the user authentication system and each user is limited to one vote for each poll. Has a logging system.
 
 ## Features
 1. Create a login-logout system.
@@ -8,6 +8,7 @@
 if still in the voting period.
 4. If the user selects the poll that the user has been voted already, it will show the previous vote.
 5. Create a `polls/tests` directory and divide the tests into separate files.
+6. Add logging to keep "logs" of events and activity.
 
 ## Acceptance Criteria
 1. Web Application can run, the index page should show all published poll questions.
